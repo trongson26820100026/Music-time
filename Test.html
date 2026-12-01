@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website của Sơn</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        padding: 32px;
+        box-sizing: border-box;
+        font-family: "Times New Roman", serif;
+        color: #3561a0;
+        background: linear-gradient(135deg, #dbeafe, #fce7f3);
+      }
+      main {
+        max-width: 850px;
+        margin: 0 auto;
+      }
+
+      section {
+        background: rgba(255, 255, 255, 0.85);
+        margin: 20px 0;
+        padding: 22px;
+        border-radius: 16px;
+        box-shadow: 0 6px 18px rgba(40, 60, 100, 0.12);
+        transition: transform 0.2s;
+      }
+
+      section:hover {
+        transform: translateY(-4px);
+      }
+      .menu {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 28px;
+      }
+
+      .menu a {
+        padding: 10px 16px;
+        border-radius: 20px;
+        background: white;
+        color: #3561a0;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .menu a:hover {
+        background: #3561a0;
+        color: white;
+      }
+
+      .avatar {
+        display: block;
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border: 5px solid white;
+        border-radius: 50%;
+        margin: 24px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav class="menu" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#so-thich">Sở thích</a>
+        <a href="#tinh-cach">Tính cách</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+
+      <img
+        class="avatar"
+        src="c:\Users\Son Nguyen\OneDrive\Pictures\anh.jpg"
+        alt="Ảnh đại diện của Sơn"
+      />
+      <h1 style="color: crimson">Xin chào! Mình là Sơn</h1>
+      <p>Chào mừng bạn đến với website cá nhân của mình!</p>
+
+      <section id="gioi-thieu">
+        <h2 style="color: darkred">Giới thiệu bản thân</h2>
+        <p>
+          Mình tên là Sơn, hiện đang là sinh viên năm nhất ngành Khoa Học Máy
+          Tính.
+        </p>
+      </section>
+
+      <section id="so-thich">
+        <h2 style="color: darkred">Sở thích cá nhân</h2>
+        <ul>
+          <li>Thích lập trình và học hỏi công nghệ mới.</li>
+          <li>Đam mê chơi game và xem phim.</li>
+          <li>Thích đi du lịch và khám phá những nơi mới.</li>
+          <li>Yêu thích âm nhạc và chơi nhạc cụ.</li>
+        </ul>
+      </section>
+
+      <section id="tinh-cach">
+        <h2 style="color: darkred">Tính cách cá nhân</h2>
+        <ul>
+          <li>Mình có tính cách thân thiện.</li>
+          <li>Mình có tính cách nhiệt tình.</li>
+          <li>Mình luôn giúp các bạn trở nên tích cực</li>
+        </ul>
+      </section>
+
+      <section id="lien-he">
+        <h2 style="color: darkred">Liên hệ</h2>
+        <p>
+          Nếu bạn muốn liên hệ với mình, hãy gửi email đến:
+          <a href="mailto:nguyentrongson26052008@gmail.com"
+            >nguyentrongson26052008@gmail.com</a
+          >
+        </p>
+        <p>
+          Hoặc số điện thoại của mình:
+          <a href="tel:0394036504">0394036504</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
